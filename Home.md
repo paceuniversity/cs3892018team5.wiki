@@ -8,7 +8,7 @@ An app that generates a daily Chinese fortune and a backstory to users. A notifi
 
 # Idea Proposal
 
-[View Here for Proposal ](https://docs.google.com/document/d/15BgPO6KPWKNefWAUQxGtGbFH2r_0EwiWyXk6ijbXvo8/edit)
+[View Here for Proposal ](https://docs.google.com/document/d/15BgPO6KPWKNefWAUQxGtGbFH2r_0EwiWyXk6ijbXvo8/edit)<br>
 [Requirements Discovery ](https://docs.google.com/document/d/153JTO21SsmyC9k4cmz0-3_J6bslnAnMOq4lD7b5TnoA/edit)
 # Calendar 
 
