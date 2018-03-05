@@ -1,9 +1,9 @@
 # Chinese Fortune Aid
 
 Team: 
-Amir Eraiba, ae25472n@pace.edu, Scrum Master 
-Varney Karwee vk76600@pace.edu, Product Owner
-Jiacheng Chen, jc37318n@pace.edu, Content Manager
+Amir Eraiba, ae25472n@pace.edu, Scrum Master <br>
+Varney Karwee vk76600@pace.edu, Product Owner <br>
+Jiacheng Chen, jc37318n@pace.edu, Content Manager <br>
 
 # Description
 
