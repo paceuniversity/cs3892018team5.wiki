@@ -1,4 +1,4 @@
-# Fortune Aid
+# Chinese Fortune Aid
 
 Team: Amir Eraiba, Varney Karwee, Jiacheng Chen
 
