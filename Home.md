@@ -18,7 +18,8 @@ An app that generates a daily Chinese fortune and a backstory to users. A notifi
 
 # Product Backlog
 [Product Backlog Document](https://docs.google.com/spreadsheets/d/1olIf5DudZ-4M5_tdcZSaCQRRt8qsqQ7KDsJAeFbB7T8/edit#gid=1860302347)<br>
-[Requirements Discovery ](https://docs.google.com/document/d/153JTO21SsmyC9k4cmz0-3_J6bslnAnMOq4lD7b5TnoA/edit)
+[Requirements Discovery ](https://docs.google.com/document/d/153JTO21SsmyC9k4cmz0-3_J6bslnAnMOq4lD7b5TnoA/edit)<br>
+[Requirements Validation] (https://docs.google.com/document/d/1P8F8jJfzAFW_hjQgaus7RiN2Ryl_HpbwicjSiBJdQOM/edit)
 # Architecture & Design
 # Content
 # Sprint 1
