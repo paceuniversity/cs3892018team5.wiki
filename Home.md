@@ -23,7 +23,8 @@ An app that generates a daily Chinese fortune and a backstory to users. A notifi
 # Architecture & Design
 # Content
 # Sprint 1
-[Sprint 1 Planning](https://docs.google.com/spreadsheets/d/1olIf5DudZ-4M5_tdcZSaCQRRt8qsqQ7KDsJAeFbB7T8/edit#gid=1829017123)
+[Sprint 1 Planning](https://docs.google.com/spreadsheets/d/1olIf5DudZ-4M5_tdcZSaCQRRt8qsqQ7KDsJAeFbB7T8/edit#gid=1829017123)<br>
+[Scrum Meeting](https://docs.google.com/document/d/1YzIInxJlHHrlqFSkRgC1TpWbSS1yxplil5tSGsl1SqI/edit)
 # Sprint 2
 # Sprint 3
 # Process description
