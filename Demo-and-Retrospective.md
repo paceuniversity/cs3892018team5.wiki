@@ -12,6 +12,8 @@
 4.Sprint Goal<br>
 5.Number of stories planned versus implemented <br>
 6.Planned versus actual velocity<br>
+7.APK<br>
+[APK link](https://drive.google.com/open?id=1YtpqAEoAt4JpJa0yiM4JrsObdFEvw_5t)
 ## **Retrospective**
 1. What should the team start doing?<br>
 2. What should the team stop doing?<br>
