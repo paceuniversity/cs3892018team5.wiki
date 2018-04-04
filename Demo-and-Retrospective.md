@@ -1,4 +1,4 @@
-## __**Demo**__
+![](![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/Screen%20Shot%202018-04-04%20at%2011.27.18%20AM.png))## __**Demo**__
 1.Icon <br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/logo.png?raw=true)<br>
 2.Demo Video<br>
@@ -20,7 +20,7 @@
 3. What should the team continue doing?<br>
 4. Status of the evolution of the product backlog<br>
 ## **Burn Down Chart**<br>
-https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/Screen%20Shot%202018-04-04%20at%2011.27.18%20AM.png<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/Screen%20Shot%202018-04-04%20at%2011.27.18%20AM.png)<br>
 ## **GitHub Stats Graph**<br>
 
 
