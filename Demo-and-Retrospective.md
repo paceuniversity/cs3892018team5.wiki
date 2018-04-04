@@ -34,8 +34,7 @@ Our product backlog changed a lot due to the UI changes such as the navigation b
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/pulse.png)
 ## **Burn Down Chart**<br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/Screen%20Shot%202018-04-04%20at%2011.27.18%20AM.png)<br>
-## **GitHub Stats Graph**<br>
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/githubgraph.png?raw=true)
+
 
 
 
