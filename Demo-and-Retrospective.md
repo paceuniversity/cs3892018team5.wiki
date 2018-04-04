@@ -20,7 +20,7 @@
 3. What should the team continue doing?<br>
 4. Status of the evolution of the product backlog<br>
 ## **Burn Down Chart**<br>
-file:///Users/AmirEraiba/Desktop/Screen%20Shot%202018-04-04%20at%2011.27.18%20AM.png<br>
+(https://docs.google.com/document/d/1eo3h3JFV5JLtVPKYV0QUg4roN4Gb_Ut0Jq0cdxQ27Fs/edit)<br>
 ## **GitHub Stats Graph**<br>
 
 
