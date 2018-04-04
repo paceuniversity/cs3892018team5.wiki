@@ -1,9 +1,9 @@
 ![](![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/Screen%20Shot%202018-04-04%20at%2011.27.18%20AM.png))## __**Demo**__
-1.Icon <br>
+# 1.Icon <br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/logo.png?raw=true)<br>
-2.Demo Video<br>
+# 2.Demo Video<br>
 https://www.youtube.com/watch?v=fWEzhvoMgY8&feature=youtu.be<br>
-3.Screenshots<br>
+# 3.Screenshots<br>
 <br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/screen1.jpg?raw=true)
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/screen2.jpg?raw=true)
