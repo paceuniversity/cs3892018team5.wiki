@@ -1,4 +1,4 @@
-![](![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/Screen%20Shot%202018-04-04%20at%2011.27.18%20AM.png))# __**Demo**__
+![](![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/Screen%20Shot%202018-04-04%20at%2011.27.18%20AM.png))
 # Icon <br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/logo.png?raw=true)<br>
 # Demo Video<br>
