@@ -24,7 +24,7 @@ We should start to use slack for communication more often making sure all our te
 2. What should the team stop doing?<br>
 When a problem arises we must try to find a solution to fix it immediately.  We do not want to have multiple conflicts evolve when we are in higher stages of development. <br>
 3. What should the team continue doing?<br>
-We should continue to use git-hub to efficiently complete our sprint goals and fulfill our user stories. <br>
+We should continue to use git-hub more efficiently to complete our sprint goals and fulfill our user stories. <br>
 4. Status of the evolution of the product backlog<br>
 Our product backlog changed a lot due to the UI changes such as the navigation bar, we also had to tweak our features and add completely new ones such as the navigation bar. Also the size of the tasks changed as we started to get familiar with android studio and how long a certain feature would take to implement.
 
