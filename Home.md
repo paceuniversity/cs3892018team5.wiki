@@ -30,9 +30,12 @@ An app that generates a daily Chinese fortune and a backstory to users. A notifi
 # Sprint 3
 # Process description
 # Communications
-Slack
+Slack<br>
+Whatsapp
 # Tools
-Android Studio
+Android Studio<br>
+GitHub<br>
+
 
 
 
