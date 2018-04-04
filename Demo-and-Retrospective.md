@@ -16,6 +16,7 @@
 [APK link](https://drive.google.com/open?id=1YtpqAEoAt4JpJa0yiM4JrsObdFEvw_5t)
 ## **Retrospective**
 1. What should the team start doing?<br>
+We should start to use slack for communication more often making sure all our team members finish their contributions such as sprint goals. <br>
 2. What should the team stop doing?<br>
 3. What should the team continue doing?<br>
 4. Status of the evolution of the product backlog<br>
