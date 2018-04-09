@@ -27,7 +27,8 @@ An app that generates a daily Chinese fortune and a backstory to users. A notifi
 [Scrum Meetings](https://docs.google.com/document/d/1YzIInxJlHHrlqFSkRgC1TpWbSS1yxplil5tSGsl1SqI/edit)<br>
 [Demo and Retrospective](https://github.com/paceuniversity/cs3892018team5/wiki/Demo-and-Retrospective)
 # Sprint 2<br>
-[Sprint2 Planning](https://docs.google.com/spreadsheets/d/1olIf5DudZ-4M5_tdcZSaCQRRt8qsqQ7KDsJAeFbB7T8/edit#gid=214210280)
+[Sprint2 Planning](https://docs.google.com/spreadsheets/d/1olIf5DudZ-4M5_tdcZSaCQRRt8qsqQ7KDsJAeFbB7T8/edit#gid=214210280)<br>
+[Scrum Meeting](https://docs.google.com/document/d/1MBrva_cgfnUd3jGD8jMM-VjUA1M7eQlqwo3lmY5bCT8/edit?usp=sharing)
 # Sprint 3
 # Process description
 # Communications
