@@ -4,10 +4,14 @@
 # Demo Video<br>
 https://www.youtube.com/watch?v=fWEzhvoMgY8&feature=youtu.be<br>
 # Screenshots<br>
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/screen1.jpg?raw=true)
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/screen2.jpg?raw=true)
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/screen3.jpg?raw=true)
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/screen4.jpg?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_splash.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_main.png?raw=true)<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_fortune2.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_word.png?raw=true)<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_fact.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_quiz_easy.png?raw=true)
+<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_quiz_mid.png?raw=true)
 <br>
 # Sprint Goal<br>
 Number of stories planned versus implemented <br>
