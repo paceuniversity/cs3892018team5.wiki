@@ -12,6 +12,7 @@ https://www.youtube.com/watch?v=fWEzhvoMgY8&feature=youtu.be<br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_quiz_easy.png?raw=true)
 <br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_quiz_mid.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_notif.png?raw=true)
 <br>
 # Sprint Goal<br>
 Number of stories planned versus implemented <br>
