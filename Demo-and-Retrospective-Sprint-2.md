@@ -22,7 +22,7 @@ Planned versus actual velocity<br>
 Our planned velocity was 50, the actual velocity ended up being 45.
 
 # APK<br>
-[APK link](https://drive.google.com/open?id=1YtpqAEoAt4JpJa0yiM4JrsObdFEvw_5t)
+[APK link](https://drive.google.com/file/d/1lVjEAUeU2_gyzdPDlnMQwkHGSzc2dktI/view?usp=sharing)
 ## **Retrospective**
 1. What should the team start doing?<br>
 We should start planning on how our team will deal with User Interface. We should try to format accordingly.  <br>
