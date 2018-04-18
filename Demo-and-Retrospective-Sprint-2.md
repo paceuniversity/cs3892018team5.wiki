@@ -33,9 +33,7 @@ We should continue to use git-hub more efficiently to complete our sprint goals 
 4. Status of the evolution of the product backlog<br>
 Our product backlog changed a lot due to the UI changes such as the navigation bar, we also had to tweak our features and add completely new ones such as the navigation bar. Also the size of the tasks changed as we started to get familiar with android studio and how long a certain feature would take to implement.
 
-### Source Code
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sourcecodefortunes.png)
-### Pulse
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/pulse.png)
+## **Contribution**
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/contributions.png?raw=true)
 ## **Burn Down Chart**<br>
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/Screen%20Shot%202018-04-04%20at%2011.27.18%20AM.png)<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/burndown2.png?raw=true)<br>
