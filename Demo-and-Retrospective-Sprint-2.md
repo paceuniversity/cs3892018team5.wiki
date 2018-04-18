@@ -16,20 +16,20 @@ https://www.youtube.com/watch?v=fWEzhvoMgY8&feature=youtu.be<br>
 <br>
 # Sprint Goal<br>
 Number of stories planned versus implemented <br>
-The number of stories that were planned was 14, we were able to implement 12 of them.
+The number of stories that were planned was 14, we were able to implement 13 of them.
 
 Planned versus actual velocity<br>
-Our planned velocity was 50, the actual velocity ended up being 45
+Our planned velocity was 50, the actual velocity ended up being 45.
 
 # APK<br>
 [APK link](https://drive.google.com/open?id=1YtpqAEoAt4JpJa0yiM4JrsObdFEvw_5t)
 ## **Retrospective**
 1. What should the team start doing?<br>
-We should start to use slack for communication more often making sure all our team members finish their contributions such as sprint goals. <br>
+We should start planning on how our team will deal with User Interface. We should try to format accordingly.  <br>
 2. What should the team stop doing?<br>
-When a problem arises we must try to find a solution to fix it immediately.  We do not want to have multiple conflicts evolve when we are in higher stages of development. <br>
+Like our last sprint we shouldn’t wait last minute to fix functionality or higher stages of our development. <br>
 3. What should the team continue doing?<br>
-We should continue to use git-hub more efficiently to complete our sprint goals and fulfill our user stories. <br>
+We should continue finish our daily duties with purpose and share new ideas within development <br>
 4. Status of the evolution of the product backlog<br>
 Our product backlog changed a lot due to the UI changes such as the navigation bar, we also had to tweak our features and add completely new ones such as the navigation bar. Also the size of the tasks changed as we started to get familiar with android studio and how long a certain feature would take to implement.
 
