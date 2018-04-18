@@ -16,13 +16,13 @@ https://youtu.be/YfnyYnxUU_w<br>
 <br>
 # Sprint Goal<br>
 Number of stories planned versus implemented <br>
-The number of stories that were planned was 14, we were able to implement 13 of them.
+The number of stories that were planned was 14, we were able to implement 14 of them.
 
 Planned versus actual velocity<br>
-Our planned velocity was 50, the actual velocity ended up being 45.
+Our planned velocity was 50, the actual velocity ended up being 50.
 
 # APK<br>
-[APK link](https://github.com/paceuniversity/cs3892018team5/archive/master.zip)
+[APK](https://drive.google.com/file/d/1e52kxflwBtBcep2EsrHgJfjixrZAr8ks/view?usp=sharing)
 ## **Retrospective**
 1. What should the team start doing?<br>
 We should start planning on how our team will deal with User Interface. We should try to format accordingly.  <br>
