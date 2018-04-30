@@ -20,7 +20,8 @@ An app that generates a daily Chinese fortune and a backstory to users. A notifi
 [Product Backlog Document](https://docs.google.com/spreadsheets/d/1olIf5DudZ-4M5_tdcZSaCQRRt8qsqQ7KDsJAeFbB7T8/edit#gid=1860302347)<br>
 [Requirements Discovery ](https://docs.google.com/document/d/153JTO21SsmyC9k4cmz0-3_J6bslnAnMOq4lD7b5TnoA/edit)<br>
 [Requirements Validation](https://docs.google.com/document/d/1P8F8jJfzAFW_hjQgaus7RiN2Ryl_HpbwicjSiBJdQOM/edit)
-# Architecture & Design
+# Architecture & Design<br>
+[Architecture](https://github.com/paceuniversity/cs3892018team5/wiki/Architecture)
 # Content
 # Sprint 1
 [Sprint 1 Planning](https://docs.google.com/spreadsheets/d/1olIf5DudZ-4M5_tdcZSaCQRRt8qsqQ7KDsJAeFbB7T8/edit#gid=1829017123)<br>
