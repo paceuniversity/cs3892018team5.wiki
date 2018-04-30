@@ -5,4 +5,9 @@
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_splash.png?raw=true)
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_main.png?raw=true)
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/new-quiz.png?raw=true)
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/new-fact.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/new-fact.png?raw=true)<br>
+## **Design**<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/design1.jpeg?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/design2.jpeg?raw=true)
+## **Firebase**<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/firebase.png?raw=true)
