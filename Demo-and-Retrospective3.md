@@ -4,15 +4,15 @@
 # Demo Video<br>
 https://youtu.be/YfnyYnxUU_w<br>
 # Screenshots<br>
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_splash.png?raw=true)
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_main.png?raw=true)<br>
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_fortune2.png?raw=true)
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_word.png?raw=true)<br>
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_fact.png?raw=true)
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_quiz_easy.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/sp3.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/sp3_fortune.png?raw=true)<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/sp_fact.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/sp_quiz_right.png?raw=true)<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/sp_quiz_wrong.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/sp_word.png?raw=true)
 <br>
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_quiz_mid.png?raw=true)
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_notif.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_splash.png?raw=true)
+
 <br>
 # Sprint Goal<br>
 Number of stories planned versus implemented <br>
