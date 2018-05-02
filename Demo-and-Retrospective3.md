@@ -14,12 +14,13 @@ https://youtu.be/YfnyYnxUU_w<br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_splash.png?raw=true)
 
 <br>
-# Sprint Goal<br>
-Number of stories planned versus implemented <br>
-The number of stories that were planned was 14, we were able to implement 14 of them.
+## **Sprint Goal**<br>
+Number of stories planned versus implemented. <br>
+During our last sprint we went back into our user stories and implemented some features that would improve our user's experience.  
+Planned versus actual velocity.<br>
+Our planned velocity was 32 the actual velocity ended up being 31<br>
+We were able to implement all users stories .<br>
 
-Planned versus actual velocity<br>
-Our planned velocity was 50, the actual velocity ended up being 47.
 
 # APK<br>
 [APK](https://drive.google.com/file/d/1mZ-E3Pyoz_FYfO6zmR_fmy0nEUm_A8ek/view?usp=sharing)
