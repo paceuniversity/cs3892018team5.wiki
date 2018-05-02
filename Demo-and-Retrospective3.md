@@ -2,7 +2,7 @@
 # Icon <br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/logo.png?raw=true)<br>
 # Demo Video<br>
-https://youtu.be/YfnyYnxUU_w<br>
+https://www.youtube.com/watch?v=fkp74cqysPY&feature=youtu.be<br>
 # Screenshots<br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/sp3.png?raw=true)
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/sp3_fortune.png?raw=true)<br>
