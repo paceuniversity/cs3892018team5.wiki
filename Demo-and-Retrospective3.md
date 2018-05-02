@@ -12,9 +12,10 @@ https://www.youtube.com/watch?v=fkp74cqysPY&feature=youtu.be<br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/sp_word.png?raw=true)
 <br>
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/sp2_splash.png?raw=true)
-
 <br>
-## **Sprint Goal**<br>
+
+
+## **Sprint Goal**
 Number of stories planned versus implemented. <br>
 During our last sprint we went back into our user stories and implemented some features that would improve our user's experience.  
 Planned versus actual velocity.<br>
@@ -35,6 +36,6 @@ We should continue finish our daily duties with purpose and share new ideas with
 Our product backlog changed a lot due to the UI changes such as the navigation bar, we also had to tweak our features and add completely new ones such as the navigation bar. Also the size of the tasks changed as we started to get familiar with android studio and how long a certain feature would take to implement.
 
 ## **Contribution**
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/contributions.png?raw=true)
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/contributions3.png?raw=true)
 ## **Burn Down Chart**<br>
-![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/drawable/burndown2.png?raw=true)<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/burndownchart.png?raw=true)<br>
