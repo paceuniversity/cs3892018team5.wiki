@@ -26,14 +26,15 @@ We were able to implement all users stories .<br>
 # APK<br>
 [APK](https://drive.google.com/file/d/1mZ-E3Pyoz_FYfO6zmR_fmy0nEUm_A8ek/view?usp=sharing)
 ## **Retrospective**
-1. What should the team start doing?<br>
-We should start planning on how our team will deal with User Interface. We should try to format accordingly.  <br>
+1. What did Your team do?<br>
+During this sprint we implemented all but one user story which had a impact of user experience. We sorted out problems resolving around our quiz screen and added more media sound pictures and fixed the UI.   <br>
 2. What should the team stop doing?<br>
-Like our last sprint we shouldn’t wait last minute to fix functionality or higher stages of our development. <br>
+We should stop adding more functionality when other key functions in our application aren’t finish <br>
 3. What should the team continue doing?<br>
-We should continue finish our daily duties with purpose and share new ideas within development <br>
+We should continue finish our daily duties with purpose and share new ideas within development. And continue to meet up in person as much as possible. As well as solve problems together when someone is stuck.
+ <br>
 4. Status of the evolution of the product backlog<br>
-Our product backlog changed a lot due to the UI changes such as the navigation bar, we also had to tweak our features and add completely new ones such as the navigation bar. Also the size of the tasks changed as we started to get familiar with android studio and how long a certain feature would take to implement.
+During this sprint we implemented more user stories onto our application. We started out by making a profile page which the user is allowed to see their face, score and contribution our application. Then we added sound to both the quiz and words screen. .
 
 ## **Contribution**
 ![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/contributions3.png?raw=true)
