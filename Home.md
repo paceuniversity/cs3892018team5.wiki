@@ -1,5 +1,6 @@
 # Chinese Fortune Aid<br>
 # Poster<br>
+![](https://github.com/paceuniversity/cs3892018team5/blob/master/app/src/main/res/mipmap-xxxhdpi/Poster.png?raw=true)
 
 
 Our Team:<br> 
