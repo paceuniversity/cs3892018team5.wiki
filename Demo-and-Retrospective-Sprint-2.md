@@ -16,7 +16,7 @@ https://youtu.be/YfnyYnxUU_w<br>
 <br>
 # Sprint Goal<br>
 Number of stories planned versus implemented <br>
-The number of stories that were planned was 14, we were able to implement 14 of them.
+The number of stories that were planned was 14, we were able to implement 10 of them.
 
 Planned versus actual velocity<br>
 Our planned velocity was 50, the actual velocity ended up being 47.
