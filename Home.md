@@ -1,4 +1,6 @@
-# Chinese Fortune Aid
+# Chinese Fortune Aid<br>
+# Poster<br>
+
 
 Our Team:<br> 
 Amir Eraiba, ae25472n@pace.edu, Scrum Master <br>
