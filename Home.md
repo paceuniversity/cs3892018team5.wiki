@@ -40,7 +40,8 @@ An app that generates a daily Chinese fortune and a backstory to users. A notifi
 [Demo and Retrospective](https://github.com/paceuniversity/cs3892018team5/wiki/Demo-and-Retrospective3)
 # Rubric<br>
 [Rubric](https://docs.google.com/spreadsheets/d/1mQmMDthovH3LVxryHFKNtfaejjFILTDCa4r1BmdfXxw/edit?usp=sharing)
-# Process description
+# Process description<br>
+[Reflection](https://docs.google.com/document/d/1UrtYR9VCbODaFJ7OVHSv6Q7yFCCUwJYbGbMcYjmcCHg/edit?usp=sharing)
 # Communications
 Slack<br>
 Whatsapp
