@@ -42,6 +42,9 @@ An app that generates a daily Chinese fortune and a backstory to users. A notifi
 [Rubric](https://docs.google.com/spreadsheets/d/1mQmMDthovH3LVxryHFKNtfaejjFILTDCa4r1BmdfXxw/edit?usp=sharing)
 # Process description<br>
 [Reflection](https://docs.google.com/document/d/1UrtYR9VCbODaFJ7OVHSv6Q7yFCCUwJYbGbMcYjmcCHg/edit?usp=sharing)
+# Presentation<br>
+[Presentation](https://docs.google.com/presentation/d/19GewZYavWNOE4FagGVMyXIh0xoOJqVmZ-sLkCvXzSeg/edit?usp=sharing)
+
 # Communications
 Slack<br>
 Whatsapp
